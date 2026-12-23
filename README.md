@@ -22,18 +22,6 @@ Structured sections for company information and services.
 
 Cross-device compatibility.
 
-📁 Project Structure
-
-hashtag-pixel/
-│
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-└── images/
-    └── (Website assets)
-
 🛠️ Getting Started
 
 Clone this repository:
