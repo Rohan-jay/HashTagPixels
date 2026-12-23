@@ -1,4 +1,4 @@
-Hashtag Pixel – Company Website
+Hashtag Pixel – Company Website - hash-tag-pixels.vercel.app
 
 A responsive company website developed for Hashtag Pixel, a startup, using HTML, CSS, and JavaScript. The project focuses on presenting the company's brand, services, and digital presence through a clean and user-friendly interface.
 
